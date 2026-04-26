@@ -1,0 +1,46 @@
+.contact {
+    width: 98%;
+}
+.section-title {
+    padding: 6.25rem 1.25rem;
+}
+textarea, input {
+    width: 100%;
+    padding: 0.875rem;
+    margin-top: 0.62rem;
+    margin-bottom: 0.62rem;
+    border: 2px solid #f0e9ff;
+    border-radius: 5px;
+    padding-left: 1.12rem;
+    font-size: 0.81rem;
+    background: transparent;
+    color: #797979;
+}
+textarea:focus,
+input:focus {
+    outline: 0;
+}
+.half-flex {
+    display: flex;
+}
+.contact__firstname {
+    padding-right: 0.94rem;
+    flex: 1;
+}
+.contact__email {
+    padding-left: 0.94rem;
+    flex: 1;
+}
+.contact__send {
+    margin-top: 1.87rem;
+}
+/* Media queries (planshetlar uchun) */
+@media only screen and (max-width: 991px) {
+    .half-flex {
+        flex-direction: column;
+    }
+    .contact__firstname,
+    .contact__email {
+        padding: 0;
+    }
+}

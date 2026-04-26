@@ -1,0 +1,207 @@
+/* Core style */
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: 'Cinzel Decorative';
+}
+.container {
+    margin: 0 2rem;
+}
+.to-uppercase {
+    text-transform: uppercase;
+}
+.clearfix {
+    clear: both;
+}
+.section-subtitle {
+    letter-spacing: 2px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    margin-left: 1rem;
+    color: #797979;
+    text-transform: uppercase;
+}
+.section-title {
+    margin-top: 5px;
+    margin-left: 1rem;
+    font-size: 42px;
+    font-weight: 700;
+    text-transform: capitalize;
+    color: #05364D;
+}
+
+a {
+    transition: all 0.3s ease-in-out;
+}
+.button {
+    border: none;
+    background: linear-gradient(to right, blue 0%, red 51%, blue 100%);
+    background-size: 200% auto;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 20px 40px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+}
+.button:hover {
+    background-position: right center;
+}
+.blur-line {
+    display: inline-block;
+    position: relative;
+    top: -2px;
+    margin-left: 5px;
+    width: 80px;
+    height: 4px;
+    background-color: rgba(237,35,159,0.6);
+    filter: blur(4px);
+    border-radius: 4px;
+}
+
+/* Main Header styles */
+.main-header {
+    display: flex;
+    position: fixed;
+    background-color: #f8faff;
+    width: 100%;
+    left: 0;
+    top: 0;
+    box-shadow: 0px 3px 16px 0px rgb(0 0 0 / 10%);
+    z-index: 10;
+}
+
+.main-header .container {
+    display: flex;
+    align-items: center;
+}
+.main-brand img {
+    width: 3.5rem;
+    border-radius: 50%;
+}
+
+.main-navigation__item {
+    display: inline-block;
+    padding: 10px;
+}
+.main-navigation__item a {
+    text-decoration: none;
+    color: steelblue;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 500;
+}
+.main-navigation__item a:hover {
+    color: #fa4;
+}
+.main-navigation__item.active a {
+    color: #fa4;
+}
+
+/* Footer section styles */
+.footer {
+    padding: 50px 0;
+    margin-top: 50px;
+    background-color: #05364D;
+    text-align: center;
+}
+.footer__brand img {
+    width: 10%;
+    text-align: center;
+}
+.footer__navigation-items {
+    margin-bottom: 50px;
+}
+.footer__navigation-item {
+    display: inline-block;
+    padding: 0 10px;
+}
+.footer__navigation-item a {
+    color: white;
+    text-decoration: none;
+}
+.footer__social {
+    display: inline-block;
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 36px;
+    color: #025955;
+    font-size: 16px;
+    margin-right: 12px;
+}
+.footer__social a {
+    color: #111;
+}
+.footer__social:hover {
+    background: linear-gradient(90deg, blue 0%, pink 100%);
+}
+.footer__social:hover i {
+    color: white;
+}
+.footer__text {
+    color: #797979;
+}
+
+  /* Media query planshetlar uchun */
+
+@media only screen and (max-width: 991px) {
+    
+    /* Navigation menu */
+    .main-navigation {
+        display: none;
+    }
+    /* Footer section */
+    .footer__navigation {
+        display: none;
+    }
+    
+}
+/* Media queries (smartphonelar uchun) */
+@media only screen and (max-width: 767px) {
+    .section-title {
+        font-size: 1.5rem;
+    }
+}
+
+/* Fonts qo'shish */
+@font-face {
+    font-family: 'Cinzel Decorative';
+    src: url(../fonts/CinzelDecorative-Black.eot);
+    src: url(../fonts/CinzelDecorative-Black.eot?#iefix) format('embedded-opentype'),
+        url(../fonts/CinzelDecorative-Black.woff2) format('woff2'),
+        url(../fonts/CinzelDecorative-Black.woff) format('woff'),
+        url(../fonts/CinzelDecorative-Black.ttf) format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cinzel Decorative';
+    src: url(../fonts/CinzelDecorative-Bold.eot);
+    src: url(../fonts/CinzelDecorative-Bold.eot?#iefix) format('embedded-opentype'),
+        url(../fonts/CinzelDecorative-Bold.woff2) format('woff2'),
+        url(../fonts/CinzelDecorative-Bold.woff) format('woff'),
+        url(../fonts/CinzelDecorative-Bold.ttf) format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cinzel Decorative';
+    src: url(../fonts/CinzelDecorative-Regular.eot);
+    src: url(../fonts/CinzelDecorative-Regular.eot?#iefix) format('embedded-opentype'),
+        url(../fonts/CinzelDecorative-Regular.woff2) format('woff2'),
+        url(../fonts/CinzelDecorative-Regular.woff) format('woff'),
+        url(../fonts/CinzelDecorative-Regular.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
